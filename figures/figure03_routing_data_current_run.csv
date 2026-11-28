@@ -1,0 +1,8 @@
+policy_abbr,policy_key,is_deployable,n,s2_share,accuracy,ci_lower,ci_upper,lower_error,upper_error
+R0,R0 always-S2,True,243,1.0000,0.8436,0.7984,0.8889,0.0452,0.0453
+R1,R1 always-S1,True,243,0.0000,0.4444,0.3827,0.5021,0.0617,0.0577
+R5,R5 global conf threshold (nested),True,243,0.9136,0.8519,0.8066,0.8971,0.0453,0.0452
+H1,H1 legacy HARP (d<=0.45 & conf>=0.65),True,243,0.8148,0.8395,0.7901,0.8848,0.0494,0.0453
+H3,H3 HARP-v3 per-family conf (nested),True,243,0.8683,0.8477,0.8025,0.8930,0.0452,0.0453
+H3d,H3d HARP-v3 + difficulty gate (nested),True,243,0.8724,0.8519,0.8066,0.8971,0.0453,0.0452
+ORC,ORC oracle (not a policy),False,243,0.5556,0.9383,0.9095,0.9671,0.0288,0.0288

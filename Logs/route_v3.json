@@ -1,0 +1,230 @@
+{
+ "R0 always-S2": {
+  "n": 243,
+  "accuracy": 0.8436,
+  "accuracy_ci95": [
+   0.7984,
+   0.8889
+  ],
+  "s2_share": 1.0,
+  "s1_share": 0.0,
+  "cost_per_1k_usd": 0.0215,
+  "latency_p50_ms": 4933.3,
+  "latency_p95_ms": 14695.2,
+  "missed_escalation_rate": 0.0,
+  "unnecessary_escalation_rate": 0.4444,
+  "per_family_accuracy": {
+   "intent": 0.774,
+   "sentiment": 0.812,
+   "nli": 0.878,
+   "multihop": 0.889,
+   "factoid": 0.875,
+   "math": 0.778
+  }
+ },
+ "R1 always-S1": {
+  "n": 243,
+  "accuracy": 0.4444,
+  "accuracy_ci95": [
+   0.3827,
+   0.5021
+  ],
+  "s2_share": 0.0,
+  "s1_share": 1.0,
+  "cost_per_1k_usd": 0.0,
+  "latency_p50_ms": 0.8,
+  "latency_p95_ms": 3.2,
+  "missed_escalation_rate": 0.5556,
+  "unnecessary_escalation_rate": 0.0,
+  "per_family_accuracy": {
+   "intent": 0.677,
+   "sentiment": 0.625,
+   "nli": 0.463,
+   "multihop": 0.508,
+   "factoid": 0.025,
+   "math": 0.417
+  }
+ },
+ "ORC oracle (not a policy)": {
+  "n": 243,
+  "accuracy": 0.9383,
+  "accuracy_ci95": [
+   0.9095,
+   0.9671
+  ],
+  "s2_share": 0.5556,
+  "s1_share": 0.4444,
+  "cost_per_1k_usd": 0.01148,
+  "latency_p50_ms": 1811.5,
+  "latency_p95_ms": 10663.6,
+  "missed_escalation_rate": 0.0,
+  "unnecessary_escalation_rate": 0.0,
+  "per_family_accuracy": {
+   "intent": 1.0,
+   "sentiment": 0.938,
+   "nli": 0.927,
+   "multihop": 0.952,
+   "factoid": 0.875,
+   "math": 0.944
+  }
+ },
+ "R5 global conf threshold (nested)": {
+  "n": 243,
+  "accuracy": 0.8519,
+  "accuracy_ci95": [
+   0.8066,
+   0.8971
+  ],
+  "s2_share": 0.9136,
+  "s1_share": 0.0864,
+  "cost_per_1k_usd": 0.0192,
+  "latency_p50_ms": 4811.2,
+  "latency_p95_ms": 13202.0,
+  "missed_escalation_rate": 0.0165,
+  "unnecessary_escalation_rate": 0.3745,
+  "per_family_accuracy": {
+   "intent": 0.903,
+   "sentiment": 0.75,
+   "nli": 0.878,
+   "multihop": 0.889,
+   "factoid": 0.875,
+   "math": 0.778
+  }
+ },
+ "H3 HARP-v3 per-family conf (nested)": {
+  "n": 243,
+  "accuracy": 0.8477,
+  "accuracy_ci95": [
+   0.8025,
+   0.893
+  ],
+  "s2_share": 0.8683,
+  "s1_share": 0.1317,
+  "cost_per_1k_usd": 0.01784,
+  "latency_p50_ms": 4762.0,
+  "latency_p95_ms": 12058.1,
+  "missed_escalation_rate": 0.0288,
+  "unnecessary_escalation_rate": 0.3416,
+  "per_family_accuracy": {
+   "intent": 0.903,
+   "sentiment": 0.75,
+   "nli": 0.878,
+   "multihop": 0.873,
+   "factoid": 0.875,
+   "math": 0.778
+  }
+ },
+ "H3d HARP-v3 + difficulty gate (nested)": {
+  "n": 243,
+  "accuracy": 0.8519,
+  "accuracy_ci95": [
+   0.8066,
+   0.8971
+  ],
+  "s2_share": 0.8724,
+  "s1_share": 0.1276,
+  "cost_per_1k_usd": 0.01789,
+  "latency_p50_ms": 4762.0,
+  "latency_p95_ms": 12058.1,
+  "missed_escalation_rate": 0.0247,
+  "unnecessary_escalation_rate": 0.3416,
+  "per_family_accuracy": {
+   "intent": 0.903,
+   "sentiment": 0.75,
+   "nli": 0.878,
+   "multihop": 0.889,
+   "factoid": 0.875,
+   "math": 0.778
+  }
+ },
+ "H1 legacy HARP (d<=0.45 & conf>=0.65)": {
+  "n": 243,
+  "accuracy": 0.8395,
+  "accuracy_ci95": [
+   0.7901,
+   0.8848
+  ],
+  "s2_share": 0.8148,
+  "s1_share": 0.1852,
+  "cost_per_1k_usd": 0.01789,
+  "latency_p50_ms": 4606.0,
+  "latency_p95_ms": 11155.6,
+  "missed_escalation_rate": 0.0412,
+  "unnecessary_escalation_rate": 0.3004,
+  "per_family_accuracy": {
+   "intent": 0.903,
+   "sentiment": 0.656,
+   "nli": 0.878,
+   "multihop": 0.889,
+   "factoid": 0.875,
+   "math": 0.778
+  }
+ },
+ "_s1_standalone": {
+  "accuracy": 0.4444,
+  "n": 243
+ },
+ "_s2_standalone": {
+  "accuracy": 0.8436,
+  "n": 243
+ },
+ "_s1_selection": {
+  "intent": "SVC-tfidf-C1-bal",
+  "sentiment": "LR-tfidf-C3",
+  "nli": "LR-tfidf-C3-bal",
+  "multihop": "LR-tfidf-C3-bal",
+  "factoid": "LR-tfidf-C30",
+  "math": "LR-tfidf-C3"
+ },
+ "_calibration": {
+  "ece_10bin": 0.0373,
+  "bins_conf_acc_n": [
+   [
+    0.02,
+    0.0,
+    35
+   ],
+   [
+    0.144,
+    0.2,
+    5
+   ],
+   [
+    0.357,
+    0.356,
+    45
+   ],
+   [
+    0.435,
+    0.292,
+    24
+   ],
+   [
+    0.553,
+    0.545,
+    77
+   ],
+   [
+    0.65,
+    0.565,
+    23
+   ],
+   [
+    0.737,
+    0.812,
+    16
+   ],
+   [
+    0.831,
+    0.8,
+    5
+   ],
+   [
+    0.976,
+    0.923,
+    13
+   ]
+  ],
+  "brier": 0.1899
+ }
+}
