@@ -1,0 +1,57 @@
+wrote 56 rows to ['/home/user/audit_iso/u7/s1s2bench/logs/RESULTS_VERIFICATION.csv', '/home/user/audit_iso/u7/home/FINAL_SUBMISSION/RESULTS_VERIFICATION.csv']
+verified     held-out items                                               243 | 243
+verified     S1 correct on held-out (count)                               110 | 110
+verified     S1 held-out accuracy                                         0.453 | 0.453
+verified     S1 held-out accuracy, intent                                 0.677 | 0.677
+verified     S1 held-out accuracy, sentiment                              0.688 | 0.688
+verified     S1 held-out accuracy, nli                                    0.463 | 0.463
+verified     S1 held-out accuracy, multihop                               0.508 | 0.508
+verified     S1 held-out accuracy, factoid                                0.025 | 0.025
+verified     S1 held-out accuracy, math                                   0.417 | 0.417
+verified     R0 always-S2: accuracy                                       0.844 | 0.844
+verified     R0 always-S2: S2 share                                       1.000 | 1.000
+verified     R0 always-S2: cost per 1,000 decisions (USD)                 0.0215 | 0.0215
+verified     R5 global conf threshold (nested): accuracy                  0.860 | 0.860
+verified     R5 global conf threshold (nested): S2 share                  0.930 | 0.930
+verified (rounding) R5 global conf threshold (nested): cost per 1,000 decisions  0.019 | 0.0193
+verified     H3 HARP-v3 per-family conf (nested): accuracy                0.848 | 0.848
+verified     H3 HARP-v3 per-family conf (nested): S2 share                0.881 | 0.881
+verified (rounding) H3 HARP-v3 per-family conf (nested): cost per 1,000 decision 0.018 | 0.0180
+verified     H3d HARP-v3 + difficulty gate (nested): accuracy             0.852 | 0.852
+verified     H3d HARP-v3 + difficulty gate (nested): S2 share             0.885 | 0.885
+verified (rounding) H3d HARP-v3 + difficulty gate (nested): cost per 1,000 decis 0.018 | 0.0181
+verified     H1 legacy HARP (d<=0.45 & conf>=0.65): accuracy              0.840 | 0.840
+verified     H1 legacy HARP (d<=0.45 & conf>=0.65): S2 share              0.807 | 0.807
+verified     H1 legacy HARP (d<=0.45 & conf>=0.65): cost per 1,000 decisi 0.0174 | 0.0174
+verified     ORC oracle (not a policy): accuracy                          0.942 | 0.942
+verified     ORC oracle (not a policy): S2 share                          0.547 | 0.547
+verified (rounding) ORC oracle (not a policy): cost per 1,000 decisions (USD)    0.011 | 0.0114
+verified (point); CI differs slightly by resampling method paired diff vs always-S2, R1 always-S1 (pp)                  -39.1 | -39.1 [-47.3, -30.9] (independent, 10k resamples)
+new          McNemar exact p, R1 always-S1 vs always-S2 (discordant 24 vs not in manuscript before this audit | 0.000
+verified (point); CI differs slightly by resampling method paired diff vs always-S2, R5 global conf threshold (nested)  +1.6 | +1.6 [+0.0, +3.7] (independent, 10k resamples)
+new          McNemar exact p, R5 global conf threshold (nested) vs always not in manuscript before this audit | 0.219
+verified (point); CI differs slightly by resampling method paired diff vs always-S2, H1 legacy HARP (d<=0.45 & conf>=0. -0.4 | -0.4 [-4.1, +3.3] (independent, 10k resamples)
+new          McNemar exact p, H1 legacy HARP (d<=0.45 & conf>=0.65) vs al not in manuscript before this audit | 1.000
+verified (point); CI differs slightly by resampling method paired diff vs always-S2, H3 HARP-v3 per-family conf (nested +0.4 | +0.4 [-2.5, +3.3] (independent, 10k resamples)
+new          McNemar exact p, H3 HARP-v3 per-family conf (nested) vs alwa not in manuscript before this audit | 1.000
+verified (point); CI differs slightly by resampling method paired diff vs always-S2, H3d HARP-v3 + difficulty gate (nes +0.8 | +0.8 [-2.1, +3.7] (independent, 10k resamples)
+new          McNemar exact p, H3d HARP-v3 + difficulty gate (nested) vs a not in manuscript before this audit | 0.774
+verified (rounding) H3 HARP-v3 per-family conf (nested): missed escalations (cou 6 (H3) | 6
+verified     H3 HARP-v3 per-family conf (nested): unnecessary escalations 87 | 87
+verified (rounding) H3d HARP-v3 + difficulty gate (nested): missed escalations ( 5 (H3d) | 5
+verified     H3d HARP-v3 + difficulty gate (nested): unnecessary escalati 87 | 87
+verified     S2 HTTP 503 failures on held-out (counted as wrong)          12 | 12
+verified     held-out S1 ECE (10 bins)                                    0.048 | 0.048
+verified     held-out S1 Brier                                            0.191 | 0.191
+verified     provenance A (count)                                         755 | 755
+verified     provenance D (count)                                         380 | 380
+verified     human_reviewed = yes (count)                                 0 | 0
+verified     gold_independently_checked = yes (count)                     0 | 0
+verified     NLI items sharing a premise with another item                116 | 116
+verified     exact duplicate prompts                                      0 | 0
+verified     training items removed for leakage                           37 | 37
+verified     pool rows removed for leakage                                184 | 184
+verified     dev rows kept                                                3119 | 3119
+verified     dev groups                                                   2505 | 2505
+verified     dev intent OOF accuracy, LinearSVC word+char (selected)      0.912 | 0.912
+verified (rounding) GSM8K related-option probe correct (of 180)                  173/180 (0.961) | 173/180 (0.961); random tie-break expectation 0.967

@@ -1,0 +1,16 @@
+series,bin,n,value
+S1 accuracy,<=0.20,123,0.561
+S1 accuracy,0.20-0.35,40,0.025
+S1 accuracy,0.35-0.45,33,0.4545
+S1 accuracy,0.45-0.60,47,0.5319
+S1 accuracy,>0.60,0,nan
+S2 accuracy,<=0.20,123,0.8455
+S2 accuracy,0.20-0.35,40,0.875
+S2 accuracy,0.35-0.45,33,0.9697
+S2 accuracy,0.45-0.60,47,0.7234
+S2 accuracy,>0.60,0,nan
+HARP full (H3d) S1 share,<=0.20,123,0.2276
+HARP full (H3d) S1 share,0.20-0.35,40,0.0
+HARP full (H3d) S1 share,0.35-0.45,33,0.0
+HARP full (H3d) S1 share,0.45-0.60,47,0.0
+HARP full (H3d) S1 share,>0.60,0,nan

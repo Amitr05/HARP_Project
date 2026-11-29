@@ -1,0 +1,4 @@
+series,n,p50_ms,p95_ms
+System-1 (local),243,1.52,2.74
+System-2 (cheap LLM),243,4933.3,14699.97
+"HARP full, routed",243,4789.0,14171.3

@@ -1,0 +1,68 @@
+intent SVC-tfidf-C1-bal {'accuracy': 0.912, 'macro_f1': 0.7794, 'n': 1705}
+sentiment NB-count {'accuracy': 0.6637, 'macro_f1': 0.6586, 'n': 336}
+nli LR-tfidf-C3-bal {'accuracy': 0.4753, 'macro_f1': 0.4746, 'n': 587}
+multihop LR-tfidf-C3-bal {'accuracy': 0.5615, 'macro_f1': 0.5614, 'n': 187}
+factoid LR-tfidf-C30 {'accuracy': 0.0563, 'macro_f1': 0.0579, 'n': 160}
+math LR-tfidf-C3 {'accuracy': 0.3542, 'macro_f1': 0.3562, 'n': 144}
+{
+ "R0 always-S2": {
+  "accuracy": 0.8436,
+  "accuracy_ci95": [
+   0.7984,
+   0.8889
+  ],
+  "s2_share": 1.0
+ },
+ "R1 always-S1": {
+  "accuracy": 0.4527,
+  "accuracy_ci95": [
+   0.3909,
+   0.5144
+  ],
+  "s2_share": 0.0
+ },
+ "ORC oracle (not a policy)": {
+  "accuracy": 0.9424,
+  "accuracy_ci95": [
+   0.9136,
+   0.9712
+  ],
+  "s2_share": 0.5473
+ },
+ "R5 global conf threshold (nested)": {
+  "accuracy": 0.8601,
+  "accuracy_ci95": [
+   0.8148,
+   0.9012
+  ],
+  "s2_share": 0.93
+ },
+ "H3 HARP-v3 per-family conf (nested)": {
+  "accuracy": 0.8477,
+  "accuracy_ci95": [
+   0.8025,
+   0.893
+  ],
+  "s2_share": 0.8807
+ },
+ "H3d HARP-v3 + difficulty gate (nested)": {
+  "accuracy": 0.8519,
+  "accuracy_ci95": [
+   0.8066,
+   0.8971
+  ],
+  "s2_share": 0.8848
+ },
+ "H1 legacy HARP (d<=0.45 & conf>=0.65)": {
+  "accuracy": 0.8395,
+  "accuracy_ci95": [
+   0.7901,
+   0.8889
+  ],
+  "s2_share": 0.8066
+ }
+}
+
+real	1m43.982s
+user	3m4.317s
+sys	0m6.147s

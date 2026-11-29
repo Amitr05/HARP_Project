@@ -1,0 +1,246 @@
+{
+  "meta": {
+    "intent": {
+      "dev_rows": 1705,
+      "groups": 1624
+    },
+    "sentiment": {
+      "dev_rows": 336,
+      "groups": 218
+    },
+    "nli": {
+      "dev_rows": 587,
+      "groups": 172
+    },
+    "multihop": {
+      "dev_rows": 187,
+      "groups": 187
+    }
+  },
+  "results": {
+    "intent": {
+      "majority (most frequent class)": {
+        "n": 1705,
+        "oof_accuracy": 0.0422,
+        "oof_macro_f1": 0.0055,
+        "predict_ms_per_item_median_fold": 0.0079
+      },
+      "NB word-counts": {
+        "n": 1705,
+        "oof_accuracy": 0.7771,
+        "oof_macro_f1": 0.5319,
+        "predict_ms_per_item_median_fold": 0.0089
+      },
+      "NB word+char counts (as in S1 selection)": {
+        "n": 1705,
+        "oof_accuracy": 0.8557,
+        "oof_macro_f1": 0.6392,
+        "predict_ms_per_item_median_fold": 0.0543
+      },
+      "LR tfidf word (C=3, balanced)": {
+        "n": 1705,
+        "oof_accuracy": 0.8639,
+        "oof_macro_f1": 0.6923,
+        "predict_ms_per_item_median_fold": 0.0172
+      },
+      "LinearSVC tfidf word (C=1, balanced)": {
+        "n": 1705,
+        "oof_accuracy": 0.8868,
+        "oof_macro_f1": 0.7272,
+        "predict_ms_per_item_median_fold": 0.0156
+      },
+      "LR tfidf char (C=3, balanced)": {
+        "n": 1705,
+        "oof_accuracy": 0.8979,
+        "oof_macro_f1": 0.7475,
+        "predict_ms_per_item_median_fold": 0.0909
+      },
+      "LinearSVC tfidf char (C=1, balanced)": {
+        "n": 1705,
+        "oof_accuracy": 0.9062,
+        "oof_macro_f1": 0.7557,
+        "predict_ms_per_item_median_fold": 0.0645
+      },
+      "LR tfidf word+char (C=3, balanced)": {
+        "n": 1705,
+        "oof_accuracy": 0.9056,
+        "oof_macro_f1": 0.745,
+        "predict_ms_per_item_median_fold": 0.1108
+      },
+      "LinearSVC tfidf word+char (C=1, balanced)": {
+        "n": 1705,
+        "oof_accuracy": 0.912,
+        "oof_macro_f1": 0.7794,
+        "predict_ms_per_item_median_fold": 0.0802
+      }
+    },
+    "sentiment": {
+      "majority (most frequent class)": {
+        "n": 336,
+        "oof_accuracy": 0.5268,
+        "oof_macro_f1": 0.345,
+        "predict_ms_per_item_median_fold": 0.0113
+      },
+      "NB word-counts": {
+        "n": 336,
+        "oof_accuracy": 0.6786,
+        "oof_macro_f1": 0.6748,
+        "predict_ms_per_item_median_fold": 0.0154
+      },
+      "NB word+char counts (as in S1 selection)": {
+        "n": 336,
+        "oof_accuracy": 0.6637,
+        "oof_macro_f1": 0.6586,
+        "predict_ms_per_item_median_fold": 0.0682
+      },
+      "LR tfidf word (C=3, balanced)": {
+        "n": 336,
+        "oof_accuracy": 0.6667,
+        "oof_macro_f1": 0.6578,
+        "predict_ms_per_item_median_fold": 0.0385
+      },
+      "LinearSVC tfidf word (C=1, balanced)": {
+        "n": 336,
+        "oof_accuracy": 0.6518,
+        "oof_macro_f1": 0.6415,
+        "predict_ms_per_item_median_fold": 0.0244
+      },
+      "LR tfidf char (C=3, balanced)": {
+        "n": 336,
+        "oof_accuracy": 0.6429,
+        "oof_macro_f1": 0.6372,
+        "predict_ms_per_item_median_fold": 0.0856
+      },
+      "LinearSVC tfidf char (C=1, balanced)": {
+        "n": 336,
+        "oof_accuracy": 0.6518,
+        "oof_macro_f1": 0.6454,
+        "predict_ms_per_item_median_fold": 0.0844
+      },
+      "LR tfidf word+char (C=3, balanced)": {
+        "n": 336,
+        "oof_accuracy": 0.631,
+        "oof_macro_f1": 0.6251,
+        "predict_ms_per_item_median_fold": 0.1022
+      },
+      "LinearSVC tfidf word+char (C=1, balanced)": {
+        "n": 336,
+        "oof_accuracy": 0.6458,
+        "oof_macro_f1": 0.6394,
+        "predict_ms_per_item_median_fold": 0.1098
+      }
+    },
+    "nli": {
+      "majority (most frequent class)": {
+        "n": 587,
+        "oof_accuracy": 0.3254,
+        "oof_macro_f1": 0.3179,
+        "predict_ms_per_item_median_fold": 0.016
+      },
+      "NB word-counts": {
+        "n": 587,
+        "oof_accuracy": 0.4412,
+        "oof_macro_f1": 0.4385,
+        "predict_ms_per_item_median_fold": 0.0193
+      },
+      "NB word+char counts (as in S1 selection)": {
+        "n": 587,
+        "oof_accuracy": 0.4293,
+        "oof_macro_f1": 0.4282,
+        "predict_ms_per_item_median_fold": 0.1279
+      },
+      "LR tfidf word (C=3, balanced)": {
+        "n": 587,
+        "oof_accuracy": 0.4668,
+        "oof_macro_f1": 0.4664,
+        "predict_ms_per_item_median_fold": 0.034
+      },
+      "LinearSVC tfidf word (C=1, balanced)": {
+        "n": 587,
+        "oof_accuracy": 0.4685,
+        "oof_macro_f1": 0.4683,
+        "predict_ms_per_item_median_fold": 0.03
+      },
+      "LR tfidf char (C=3, balanced)": {
+        "n": 587,
+        "oof_accuracy": 0.4668,
+        "oof_macro_f1": 0.4645,
+        "predict_ms_per_item_median_fold": 0.1595
+      },
+      "LinearSVC tfidf char (C=1, balanced)": {
+        "n": 587,
+        "oof_accuracy": 0.46,
+        "oof_macro_f1": 0.4593,
+        "predict_ms_per_item_median_fold": 0.1557
+      },
+      "LR tfidf word+char (C=3, balanced)": {
+        "n": 587,
+        "oof_accuracy": 0.4753,
+        "oof_macro_f1": 0.4746,
+        "predict_ms_per_item_median_fold": 0.3972
+      },
+      "LinearSVC tfidf word+char (C=1, balanced)": {
+        "n": 587,
+        "oof_accuracy": 0.4583,
+        "oof_macro_f1": 0.4579,
+        "predict_ms_per_item_median_fold": 0.1957
+      }
+    },
+    "multihop": {
+      "majority (most frequent class)": {
+        "n": 187,
+        "oof_accuracy": 0.4118,
+        "oof_macro_f1": 0.4056,
+        "predict_ms_per_item_median_fold": 0.0315
+      },
+      "NB word-counts": {
+        "n": 187,
+        "oof_accuracy": 0.4973,
+        "oof_macro_f1": 0.497,
+        "predict_ms_per_item_median_fold": 0.04
+      },
+      "NB word+char counts (as in S1 selection)": {
+        "n": 187,
+        "oof_accuracy": 0.5348,
+        "oof_macro_f1": 0.5348,
+        "predict_ms_per_item_median_fold": 0.2332
+      },
+      "LR tfidf word (C=3, balanced)": {
+        "n": 187,
+        "oof_accuracy": 0.5455,
+        "oof_macro_f1": 0.5442,
+        "predict_ms_per_item_median_fold": 0.0619
+      },
+      "LinearSVC tfidf word (C=1, balanced)": {
+        "n": 187,
+        "oof_accuracy": 0.5455,
+        "oof_macro_f1": 0.5442,
+        "predict_ms_per_item_median_fold": 0.0601
+      },
+      "LR tfidf char (C=3, balanced)": {
+        "n": 187,
+        "oof_accuracy": 0.5508,
+        "oof_macro_f1": 0.5502,
+        "predict_ms_per_item_median_fold": 0.2884
+      },
+      "LinearSVC tfidf char (C=1, balanced)": {
+        "n": 187,
+        "oof_accuracy": 0.5508,
+        "oof_macro_f1": 0.5507,
+        "predict_ms_per_item_median_fold": 0.2908
+      },
+      "LR tfidf word+char (C=3, balanced)": {
+        "n": 187,
+        "oof_accuracy": 0.5615,
+        "oof_macro_f1": 0.5614,
+        "predict_ms_per_item_median_fold": 0.5764
+      },
+      "LinearSVC tfidf word+char (C=1, balanced)": {
+        "n": 187,
+        "oof_accuracy": 0.5508,
+        "oof_macro_f1": 0.5508,
+        "predict_ms_per_item_median_fold": 0.3359
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+system,family,n,accuracy,ci_lo,ci_hi
+System-1,intent,31,0.6774,0.5161,0.8387
+System-1,sentiment,32,0.6875,0.5312,0.8438
+System-1,nli,41,0.4634,0.3171,0.6098
+System-1,multihop,63,0.5079,0.381,0.619
+System-1,factoid,40,0.025,0.0,0.075
+System-1,math,36,0.4167,0.25,0.5833
+System-2,intent,31,0.7742,0.6129,0.9032
+System-2,sentiment,32,0.8125,0.6875,0.9375
+System-2,nli,41,0.878,0.7805,0.9756
+System-2,multihop,63,0.8889,0.8095,0.9524
+System-2,factoid,40,0.875,0.775,0.975
+System-2,math,36,0.7778,0.6389,0.9167
+HARP full (H3d),intent,31,0.9032,0.7742,1.0
+HARP full (H3d),sentiment,32,0.8125,0.6875,0.9375
+HARP full (H3d),nli,41,0.8293,0.7073,0.9268
+HARP full (H3d),multihop,63,0.8889,0.8095,0.9524
+HARP full (H3d),factoid,40,0.875,0.775,0.975
+HARP full (H3d),math,36,0.7778,0.6389,0.9167
+R5 global,intent,31,0.9032,0.7742,1.0
+R5 global,sentiment,32,0.8125,0.6875,0.9375
+R5 global,nli,41,0.878,0.7805,0.9756
+R5 global,multihop,63,0.8889,0.8095,0.9524
+R5 global,factoid,40,0.875,0.775,0.975
+R5 global,math,36,0.7778,0.6389,0.9167

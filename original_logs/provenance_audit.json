@@ -1,0 +1,189 @@
+{
+ "items": 1135,
+ "by_category": {
+  "A": 755,
+  "D": 380
+ },
+ "by_category_pct": {
+  "A": 66.5,
+  "D": 33.5
+ },
+ "by_family_and_category": {
+  "intent|A": 155,
+  "sentiment|A": 150,
+  "nli|A": 200,
+  "factoid|D": 200,
+  "multihop|A": 250,
+  "math|D": 180
+ },
+ "by_source_family": {
+  "banking77|intent": 99,
+  "clinc150|intent": 56,
+  "sst2|sentiment": 150,
+  "snli|nli": 200,
+  "triviaqa|factoid": 200,
+  "strategyqa|multihop": 150,
+  "boolq|multihop": 100,
+  "gsm8k|math": 180
+ },
+ "exact_duplicate_prompts_items_in_groups_gt1": 0,
+ "nli_items_sharing_premise": 116,
+ "nli_items": 200,
+ "mcq_stem_templates_distinct": 380,
+ "mcq_items": 380,
+ "mcq_top_stems": [
+  [
+   "what was president gerald ford s middle name",
+   1
+  ],
+  [
+   "art garfunkel trained for which profession although he didn t qualify",
+   1
+  ],
+  [
+   "who was the last inmate of spandau jail in berlin",
+   1
+  ]
+ ],
+ "gold_label_top_counts": {
+  "intent": [
+   [
+    "OOS",
+    20
+   ],
+   [
+    "top_up_limits",
+    11
+   ],
+   [
+    "supported_cards_and_currencies",
+    10
+   ],
+   [
+    "card_not_working",
+    9
+   ],
+   [
+    "pending_top_up",
+    9
+   ],
+   [
+    "topping_up_by_card",
+    8
+   ]
+  ],
+  "sentiment": [
+   [
+    "negative",
+    77
+   ],
+   [
+    "positive",
+    73
+   ]
+  ],
+  "nli": [
+   [
+    "contradiction",
+    72
+   ],
+   [
+    "neutral",
+    66
+   ],
+   [
+    "entailment",
+    62
+   ]
+  ],
+  "multihop": [
+   [
+    "yes",
+    137
+   ],
+   [
+    "no",
+    113
+   ]
+  ],
+  "factoid": [
+   [
+    "C",
+    55
+   ],
+   [
+    "A",
+    54
+   ],
+   [
+    "D",
+    46
+   ],
+   [
+    "B",
+    45
+   ]
+  ],
+  "math": [
+   [
+    "D",
+    50
+   ],
+   [
+    "C",
+    47
+   ],
+   [
+    "B",
+    46
+   ],
+   [
+    "A",
+    37
+   ]
+  ]
+ },
+ "hops_by_family": {
+  "intent": {
+   "1": 155
+  },
+  "sentiment": {
+   "1": 150
+  },
+  "nli": {
+   "1": 200
+  },
+  "multihop": {
+   "2": 250
+  },
+  "factoid": {
+   "1": 200
+  },
+  "math": {
+   "1": 102,
+   "3": 42,
+   "2": 36
+  }
+ },
+ "gsm8k_distractor_probe": {
+  "n": 180,
+  "accuracy_most_related_option": 0.961,
+  "chance": 0.25
+ },
+ "gold_text_templates": [
+  [
+   "TX X X X X X X.",
+   203
+  ],
+  [
+   "TX X X X.",
+   150
+  ],
+  [
+   "TX X X X X.",
+   107
+  ]
+ ],
+ "human_reviewed_items": 0,
+ "independently_checked_gold_items": 0
+}

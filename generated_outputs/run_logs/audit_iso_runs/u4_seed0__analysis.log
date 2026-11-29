@@ -1,0 +1,25 @@
+intent SVC-tfidf-C1-bal {'accuracy': 0.912, 'macro_f1': 0.7794, 'n': 1705}
+sentiment NB-count {'accuracy': 0.6637, 'macro_f1': 0.6586, 'n': 336}
+nli LR-tfidf-C3-bal {'accuracy': 0.4753, 'macro_f1': 0.4746, 'n': 587}
+multihop LR-tfidf-C3-bal {'accuracy': 0.5615, 'macro_f1': 0.5614, 'n': 187}
+factoid LR-tfidf-C30 {'accuracy': 0.0563, 'macro_f1': 0.0579, 'n': 160}
+math LR-tfidf-C3 {'accuracy': 0.3542, 'macro_f1': 0.3562, 'n': 144}
+# v4 analysis summary (figures from existing logs; no model calls)
+
+Held-out items: 243. System-1 selection re-run deterministically (dev only).
+
+Classification of each figure: measured = computed from recorded held-out outcomes; exploratory = computed on the held-out set without a separate validation set (threshold sweep); illustrative = none (no synthetic figures in v4).
+
+## Ablation
+
+| variant | routed accuracy | S2 share | feasibility violations |
+|---|---|---|---|
+| Full HARP (conf + difficulty + admissibility, per-family) | 0.852 | 0.885 | 0 (typed gate active) |
+| Without difficulty gate | 0.848 | 0.881 | 0 (typed gate active) |
+| Global threshold instead of per-family (R5) | 0.860 | 0.930 | 0.129 (no contract check) |
+| Legacy HARP rule (fixed d and conf thresholds) | 0.840 | 0.807 | 0 (typed gate active) |
+| Without confidence gate (difficulty only + admissibility) | 0.490 | 0.193 | 0 (typed gate active) |
+| Without admissibility gate (label-only accuracy unchanged) | 0.852 | 0.885 | 0.077 (56 rows) |
+
+Runtime: 118 s.
+EXIT 0

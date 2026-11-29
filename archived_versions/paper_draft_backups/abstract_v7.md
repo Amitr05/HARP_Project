@@ -1,0 +1,7 @@
+**Purpose.** Typed System-1 (S1) decision models return a choice, a score or an explicit null, whereas System-2 (S2) large language models (LLMs) generate free text at higher cost. We ask whether a router can send each prompt to S1, S2 or a hybrid, with output admissibility as a hard constraint.
+
+**Methods.** We built S1S2-Bench v0.2: 1,135 public-dataset items in six families, each rendered under three output contracts (3,405 decision instances). Items were split into grouped development and 243-item held-out sets. The bag-of-words S1 stand-in and all thresholds were chosen on development data only. We compared always-S1, always-S2, HARP variants and an oracle, using paired bootstrap intervals and exact McNemar tests.
+
+**Results.** The S1 stand-in scored 0.453 on held-out items (aggregate expected calibration error 0.048). Always-S2 scored 0.844; HARP-v3 scored 0.848 (95% CI 0.802 to 0.893) and sent 88.1% of items to S2. Its paired difference from always-S2 was +0.4 points (95% CI −2.5 to +3.3), so no accuracy gain was shown. The oracle (0.942) is an unattainable reference. The 80% target is met, but always-S2 already meets it. In the math family a question-blind rule scores 96% against 25% chance, so math results do not measure reasoning.
+
+**Conclusion.** On this proof-of-concept benchmark, admissibility-aware routing did not measurably change accuracy relative to always-S2 and saved 12% of S2 calls. The typed model Jev was not evaluated. The findings show no cost or accuracy benefit and call for replication on independent, human-written prompts.

@@ -1,0 +1,36 @@
+{
+  "status": "measured; dev-only exploratory post-hoc comparison; selection NOT changed; no test data read",
+  "folds": "GroupKFold(5) on CP.group_key, identical to s1_v3.select_family",
+  "models": {
+    "NB-count (selected; in selection grid)": {
+      "n": 336,
+      "oof_accuracy": 0.6637,
+      "oof_macro_f1": 0.6586
+    },
+    "NB word-counts (baseline; outside grid)": {
+      "n": 336,
+      "oof_accuracy": 0.6786,
+      "oof_macro_f1": 0.6748
+    }
+  },
+  "difference_word_counts_minus_selected": {
+    "accuracy": 0.0149,
+    "accuracy_ci95_paired_bootstrap": [
+      -0.0298,
+      0.0565
+    ],
+    "macro_f1": 0.0162,
+    "macro_f1_ci95_paired_bootstrap": [
+      -0.0282,
+      0.0598
+    ],
+    "bootstrap_resamples": 10000,
+    "seed": 0,
+    "share_of_resamples_with_word_counts_ahead_macroF1": 0.7693
+  },
+  "discordant_rows": {
+    "word_counts_only_correct": 30,
+    "selected_only_correct": 25,
+    "exact_mcnemar_p": 0.5901
+  }
+}

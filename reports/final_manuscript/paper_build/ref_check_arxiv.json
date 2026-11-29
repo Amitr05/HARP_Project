@@ -1,0 +1,907 @@
+{
+ "arx": {
+  "aggarwal2023": "2310.12963",
+  "agrawal2025llmrank": "2510.01234",
+  "angelopoulos2021": "2110.01052",
+  "banino": "2107.05407",
+  "barrak2025cargo": "2509.14899",
+  "bengio": "1709.08568",
+  "bowman2015": "1508.05326",
+  "casanueva2020": "2003.04807",
+  "chen2020frugalml": "2006.07512",
+  "chen2023frugal": "2305.05176",
+  "chen2024": "2412.21187",
+  "clark2019": "1905.10044",
+  "cobbe2021": "2110.14168",
+  "deepseek2025": "2501.12948",
+  "dehghani": "1807.03819",
+  "dekoninck2024": "2410.10347",
+  "ding2024": "2404.14618",
+  "ding2025bestroute": "2506.22716",
+  "du2025cdr": "2508.16636",
+  "feng2024": "2410.03834",
+  "geva2021": "2101.02235",
+  "google": "2508.15734",
+  "graves": "1603.08983",
+  "he2025selfroute": "2505.20664",
+  "hu2024": "2403.12031",
+  "jitkrittum2023": "2307.02764",
+  "joshi2017": "1705.03551",
+  "kuhn2023": "2302.09664",
+  "li2025survey": "2502.17419",
+  "li2026llmrouterbench": "2601.07206",
+  "lin2025speed": "2507.03704",
+  "madras2018": "1711.06664",
+  "moslem2026": "2603.04445",
+  "mozannar2020": "2006.01862",
+  "muennighoff2025": "2501.19393",
+  "ong2024": "2406.18665",
+  "pan2025r2r": "2505.19435",
+  "quach2023": "2306.10193",
+  "snell": "2408.03314",
+  "srivastava": "2507.04023",
+  "su2025": "2505.00127",
+  "trace2025": "2510.07880",
+  "tu2025autothink": "2505.10832",
+  "wang": "2203.11171",
+  "wei": "2201.11903",
+  "yang2026twin": "2605.18859",
+  "yao": "2305.10601",
+  "zhang2025alphaone": "2505.24863",
+  "zhang2026evoroute": "2601.02695",
+  "zhao2025difficulty": "2511.03808",
+  "zheng2025disrouter": "2510.19208",
+  "zhou2023ifeval": "2311.07911",
+  "zhou2026": "2604.10739"
+ },
+ "got": {
+  "2006.07512": [
+   "FrugalML: How to Use ML Prediction APIs More Accurately and Cheaply",
+   [
+    "Lingjiao Chen",
+    "Matei Zaharia",
+    "James Zou"
+   ],
+   "2020"
+  ],
+  "2403.12031": [
+   "RouterBench: A Benchmark for Multi-LLM Routing System",
+   [
+    "Qitian Jason Hu",
+    "Jacob Bieker",
+    "Xiuyu Li",
+    "Nan Jiang",
+    "Benjamin Keigwin",
+    "Gaurav Ranganath",
+    "Kurt Keutzer",
+    "Shriyash Kaustubh Upadhyay"
+   ],
+   "2024"
+  ],
+  "2311.07911": [
+   "Instruction-Following Evaluation for Large Language Models",
+   [
+    "Jeffrey Zhou",
+    "Tianjian Lu",
+    "Swaroop Mishra",
+    "Siddhartha Brahma",
+    "Sujoy Basu",
+    "Yi Luan",
+    "Denny Zhou",
+    "Le Hou"
+   ],
+   "2023"
+  ],
+  "2305.05176": [
+   "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+   [
+    "Lingjiao Chen",
+    "Matei Zaharia",
+    "James Zou"
+   ],
+   "2023"
+  ],
+  "2201.11903": [
+   "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   [
+    "Jason Wei",
+    "Xuezhi Wang",
+    "Dale Schuurmans",
+    "Maarten Bosma",
+    "Brian Ichter",
+    "Fei Xia",
+    "Ed Chi",
+    "Quoc Le",
+    "Denny Zhou"
+   ],
+   "2022"
+  ],
+  "2203.11171": [
+   "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+   [
+    "Xuezhi Wang",
+    "Jason Wei",
+    "Dale Schuurmans",
+    "Quoc Le",
+    "Ed Chi",
+    "Sharan Narang",
+    "Aakanksha Chowdhery",
+    "Denny Zhou"
+   ],
+   "2022"
+  ],
+  "1905.10044": [
+   "BoolQ: Exploring the Surprising Difficulty of Natural Yes/No Questions",
+   [
+    "Christopher Clark",
+    "Kenton Lee",
+    "Ming-Wei Chang",
+    "Tom Kwiatkowski",
+    "Michael Collins",
+    "Kristina Toutanova"
+   ],
+   "2019"
+  ],
+  "1709.08568": [
+   "The Consciousness Prior",
+   [
+    "Yoshua Bengio"
+   ],
+   "2017"
+  ],
+  "2412.21187": [
+   "Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs",
+   [
+    "Xingyu Chen",
+    "Jiahao Xu",
+    "Tian Liang",
+    "Zhiwei He",
+    "Jianhui Pang",
+    "Dian Yu",
+    "Linfeng Song",
+    "Qiuzhi Liu",
+    "Mengfei Zhou",
+    "Zhuosheng Zhang",
+    "Rui Wang",
+    "Zhaopeng Tu",
+    "Haitao Mi",
+    "Dong Yu"
+   ],
+   "2024"
+  ],
+  "2505.20664": [
+   "Self-Route: Automatic Mode Switching via Capability Estimation for Efficient Reasoning",
+   [
+    "Yang He",
+    "Xiao Ding",
+    "Bibo Cai",
+    "Yufei Zhang",
+    "Kai Xiong",
+    "Zhouhao Sun",
+    "Bing Qin",
+    "Ting Liu"
+   ],
+   "2025"
+  ],
+  "2507.03704": [
+   "Controlling Thinking Speed in Reasoning Models",
+   [
+    "Zhengkai Lin",
+    "Zhihang Fu",
+    "Ze Chen",
+    "Chao Chen",
+    "Liang Xie",
+    "Wenxiao Wang",
+    "Deng Cai",
+    "Zheng Wang",
+    "Jieping Ye"
+   ],
+   "2025"
+  ],
+  "1711.06664": [
+   "Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer",
+   [
+    "David Madras",
+    "Toniann Pitassi",
+    "Richard Zemel"
+   ],
+   "2017"
+  ],
+  "1508.05326": [
+   "A large annotated corpus for learning natural language inference",
+   [
+    "Samuel R. Bowman",
+    "Gabor Angeli",
+    "Christopher Potts",
+    "Christopher D. Manning"
+   ],
+   "2015"
+  ],
+  "2505.10832": [
+   "Learning When to Think: Shaping Adaptive Reasoning in R1-Style Models via Multi-Stage RL",
+   [
+    "Songjun Tu",
+    "Jiahao Lin",
+    "Qichao Zhang",
+    "Xiangyu Tian",
+    "Linjing Li",
+    "Xiangyuan Lan",
+    "Dongbin Zhao"
+   ],
+   "2025"
+  ],
+  "2110.14168": [
+   "Training Verifiers to Solve Math Word Problems",
+   [
+    "Karl Cobbe",
+    "Vineet Kosaraju",
+    "Mohammad Bavarian",
+    "Mark Chen",
+    "Heewoo Jun",
+    "Lukasz Kaiser",
+    "Matthias Plappert",
+    "Jerry Tworek",
+    "Jacob Hilton",
+    "Reiichiro Nakano",
+    "Christopher Hesse",
+    "John Schulman"
+   ],
+   "2021"
+  ],
+  "2003.04807": [
+   "Efficient Intent Detection with Dual Sentence Encoders",
+   [
+    "I\u00f1igo Casanueva",
+    "Tadas Tem\u010dinas",
+    "Daniela Gerz",
+    "Matthew Henderson",
+    "Ivan Vuli\u0107"
+   ],
+   "2020"
+  ],
+  "2101.02235": [
+   "Did Aristotle Use a Laptop? A Question Answering Benchmark with Implicit Reasoning Strategies",
+   [
+    "Mor Geva",
+    "Daniel Khashabi",
+    "Elad Segal",
+    "Tushar Khot",
+    "Dan Roth",
+    "Jonathan Berant"
+   ],
+   "2021"
+  ],
+  "2110.01052": [
+   "Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control",
+   [
+    "Anastasios N. Angelopoulos",
+    "Stephen Bates",
+    "Emmanuel J. Cand\u00e8s",
+    "Michael I. Jordan",
+    "Lihua Lei"
+   ],
+   "2021"
+  ],
+  "2305.10601": [
+   "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+   [
+    "Shunyu Yao",
+    "Dian Yu",
+    "Jeffrey Zhao",
+    "Izhak Shafran",
+    "Thomas L. Griffiths",
+    "Yuan Cao",
+    "Karthik Narasimhan"
+   ],
+   "2023"
+  ],
+  "2306.10193": [
+   "Conformal Language Modeling",
+   [
+    "Victor Quach",
+    "Adam Fisch",
+    "Tal Schuster",
+    "Adam Yala",
+    "Jae Ho Sohn",
+    "Tommi S. Jaakkola",
+    "Regina Barzilay"
+   ],
+   "2023"
+  ],
+  "2302.09664": [
+   "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+   [
+    "Lorenz Kuhn",
+    "Yarin Gal",
+    "Sebastian Farquhar"
+   ],
+   "2023"
+  ],
+  "2505.19435": [
+   "Route to Reason: Adaptive Routing for LLM and Reasoning Strategy Selection",
+   [
+    "Zhihong Pan",
+    "Kai Zhang",
+    "Yuze Zhao",
+    "Yupeng Han"
+   ],
+   "2025"
+  ],
+  "2501.12948": [
+   "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+   [
+    " DeepSeek-AI",
+    "Daya Guo",
+    "Dejian Yang",
+    "Haowei Zhang",
+    "Junxiao Song",
+    "Peiyi Wang",
+    "Qihao Zhu",
+    "Runxin Xu",
+    "Ruoyu Zhang",
+    "Shirong Ma",
+    "Xiao Bi",
+    "Xiaokang Zhang",
+    "Xingkai Yu",
+    "Yu Wu",
+    "Z. F. Wu",
+    "Zhibin Gou",
+    "Zhihong Shao",
+    "Zhuoshu Li",
+    "Ziyi Gao",
+    "Aixin Liu",
+    "Bing Xue",
+    "Bingxuan Wang",
+    "Bochao Wu",
+    "Bei Feng",
+    "Chengda Lu",
+    "Chenggang Zhao",
+    "Chengqi Deng",
+    "Chenyu Zhang",
+    "Chong Ruan",
+    "Damai Dai",
+    "Deli Chen",
+    "Dongjie Ji",
+    "Erhang Li",
+    "Fangyun Lin",
+    "Fucong Dai",
+    "Fuli Luo",
+    "Guangbo Hao",
+    "Guanting Chen",
+    "Guowei Li",
+    "H. Zhang",
+    "Han Bao",
+    "Hanwei Xu",
+    "Haocheng Wang",
+    "Honghui Ding",
+    "Huajian Xin",
+    "Huazuo Gao",
+    "Hui Qu",
+    "Hui Li",
+    "Jianzhong Guo",
+    "Jiashi Li",
+    "Jiawei Wang",
+    "Jingchang Chen",
+    "Jingyang Yuan",
+    "Junjie Qiu",
+    "Junlong Li",
+    "J. L. Cai",
+    "Jiaqi Ni",
+    "Jian Liang",
+    "Jin Chen",
+    "Kai Dong",
+    "Kai Hu",
+    "Kaige Gao",
+    "Kang Guan",
+    "Kexin Huang",
+    "Kuai Yu",
+    "Lean Wang",
+    "Lecong Zhang",
+    "Liang Zhao",
+    "Litong Wang",
+    "Liyue Zhang",
+    "Lei Xu",
+    "Leyi Xia",
+    "Mingchuan Zhang",
+    "Minghua Zhang",
+    "Minghui Tang",
+    "Meng Li",
+    "Miaojun Wang",
+    "Mingming Li",
+    "Ning Tian",
+    "Panpan Huang",
+    "Peng Zhang",
+    "Qiancheng Wang",
+    "Qinyu Chen",
+    "Qiushi Du",
+    "Ruiqi Ge",
+    "Ruisong Zhang",
+    "Ruizhe Pan",
+    "Runji Wang",
+    "R. J. Chen",
+    "R. L. Jin",
+    "Ruyi Chen",
+    "Shanghao Lu",
+    "Shangyan Zhou",
+    "Shanhuang Chen",
+    "Shengfeng Ye",
+    "Shiyu Wang",
+    "Shuiping Yu",
+    "Shunfeng Zhou",
+    "Shuting Pan",
+    "S. S. Li",
+    "Shuang Zhou",
+    "Shaoqing Wu",
+    "Shengfeng Ye",
+    "Tao Yun",
+    "Tian Pei",
+    "Tianyu Sun",
+    "T. Wang",
+    "Wangding Zeng",
+    "Wanjia Zhao",
+    "Wen Liu",
+    "Wenfeng Liang",
+    "Wenjun Gao",
+    "Wenqin Yu",
+    "Wentao Zhang",
+    "W. L. Xiao",
+    "Wei An",
+    "Xiaodong Liu",
+    "Xiaohan Wang",
+    "Xiaokang Chen",
+    "Xiaotao Nie",
+    "Xin Cheng",
+    "Xin Liu",
+    "Xin Xie",
+    "Xingchao Liu",
+    "Xinyu Yang",
+    "Xinyuan Li",
+    "Xuecheng Su",
+    "Xuheng Lin",
+    "X. Q. Li",
+    "Xiangyue Jin",
+    "Xiaojin Shen",
+    "Xiaosha Chen",
+    "Xiaowen Sun",
+    "Xiaoxiang Wang",
+    "Xinnan Song",
+    "Xinyi Zhou",
+    "Xianzu Wang",
+    "Xinxia Shan",
+    "Y. K. Li",
+    "Y. Q. Wang",
+    "Y. X. Wei",
+    "Yang Zhang",
+    "Yanhong Xu",
+    "Yao Li",
+    "Yao Zhao",
+    "Yaofeng Sun",
+    "Yaohui Wang",
+    "Yi Yu",
+    "Yichao Zhang",
+    "Yifan Shi",
+    "Yiliang Xiong",
+    "Ying He",
+    "Yishi Piao",
+    "Yisong Wang",
+    "Yixuan Tan",
+    "Yiyang Ma",
+    "Yiyuan Liu",
+    "Yongqiang Guo",
+    "Yuan Ou",
+    "Yuduan Wang",
+    "Yue Gong",
+    "Yuheng Zou",
+    "Yujia He",
+    "Yunfan Xiong",
+    "Yuxiang Luo",
+    "Yuxiang You",
+    "Yuxuan Liu",
+    "Yuyang Zhou",
+    "Y. X. Zhu",
+    "Yanhong Xu",
+    "Yanping Huang",
+    "Yaohui Li",
+    "Yi Zheng",
+    "Yuchen Zhu",
+    "Yunxian Ma",
+    "Ying Tang",
+    "Yukun Zha",
+    "Yuting Yan",
+    "Z. Z. Ren",
+    "Zehui Ren",
+    "Zhangli Sha",
+    "Zhe Fu",
+    "Zhean Xu",
+    "Zhenda Xie",
+    "Zhengyan Zhang",
+    "Zhewen Hao",
+    "Zhicheng Ma",
+    "Zhigang Yan",
+    "Zhiyu Wu",
+    "Zihui Gu",
+    "Zijia Zhu",
+    "Zijun Liu",
+    "Zilin Li",
+    "Ziwei Xie",
+    "Ziyang Song",
+    "Zizheng Pan",
+    "Zhen Huang",
+    "Zhipeng Xu",
+    "Zhongyu Zhang",
+    "Zhen Zhang"
+   ],
+   "2025"
+  ],
+  "2307.02764": [
+   "When Does Confidence-Based Cascade Deferral Suffice?",
+   [
+    "Wittawat Jitkrittum",
+    "Neha Gupta",
+    "Aditya Krishna Menon",
+    "Harikrishna Narasimhan",
+    "Ankit Singh Rawat",
+    "Sanjiv Kumar"
+   ],
+   "2023"
+  ],
+  "1807.03819": [
+   "Universal Transformers",
+   [
+    "Mostafa Dehghani",
+    "Stephan Gouws",
+    "Oriol Vinyals",
+    "Jakob Uszkoreit",
+    "\u0141ukasz Kaiser"
+   ],
+   "2018"
+  ],
+  "2006.01862": [
+   "Consistent Estimators for Learning to Defer to an Expert",
+   [
+    "Hussein Mozannar",
+    "David Sontag"
+   ],
+   "2020"
+  ],
+  "1705.03551": [
+   "TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension",
+   [
+    "Mandar Joshi",
+    "Eunsol Choi",
+    "Daniel S. Weld",
+    "Luke Zettlemoyer"
+   ],
+   "2017"
+  ],
+  "2410.03834": [
+   "GraphRouter: A Graph-based Router for LLM Selections",
+   [
+    "Tao Feng",
+    "Yanzhen Shen",
+    "Jiaxuan You"
+   ],
+   "2024"
+  ],
+  "2502.17419": [
+   "From System 1 to System 2: A Survey of Reasoning Large Language Models",
+   [
+    "Zhong-Zhi Li",
+    "Duzhen Zhang",
+    "Ming-Liang Zhang",
+    "Jiaxin Zhang",
+    "Zengyan Liu",
+    "Yuxuan Yao",
+    "Haotian Xu",
+    "Junhao Zheng",
+    "Pei-Jie Wang",
+    "Xiuyi Chen",
+    "Yingying Zhang",
+    "Fei Yin",
+    "Jiahua Dong",
+    "Zhiwei Li",
+    "Bao-Long Bi",
+    "Ling-Rui Mei",
+    "Junfeng Fang",
+    "Xiao Liang",
+    "Zhijiang Guo",
+    "Le Song",
+    "Cheng-Lin Liu"
+   ],
+   "2025"
+  ],
+  "2505.00127": [
+   "Between Underthinking and Overthinking: An Empirical Study of Reasoning Length and correctness in LLMs",
+   [
+    "Jinyan Su",
+    "Jennifer Healey",
+    "Preslav Nakov",
+    "Claire Cardie"
+   ],
+   "2025"
+  ],
+  "2410.10347": [
+   "A Unified Approach to Routing and Cascading for LLMs",
+   [
+    "Jasper Dekoninck",
+    "Maximilian Baader",
+    "Martin Vechev"
+   ],
+   "2024"
+  ],
+  "2107.05407": [
+   "PonderNet: Learning to Ponder",
+   [
+    "Andrea Banino",
+    "Jan Balaguer",
+    "Charles Blundell"
+   ],
+   "2021"
+  ],
+  "1603.08983": [
+   "Adaptive Computation Time for Recurrent Neural Networks",
+   [
+    "Alex Graves"
+   ],
+   "2016"
+  ],
+  "2408.03314": [
+   "Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters",
+   [
+    "Charlie Snell",
+    "Jaehoon Lee",
+    "Kelvin Xu",
+    "Aviral Kumar"
+   ],
+   "2024"
+  ],
+  "2310.12963": [
+   "AutoMix: Automatically Mixing Language Models",
+   [
+    "Pranjal Aggarwal",
+    "Aman Madaan",
+    "Ankit Anand",
+    "Srividya Pranavi Potharaju",
+    "Swaroop Mishra",
+    "Pei Zhou",
+    "Aditya Gupta",
+    "Dheeraj Rajagopal",
+    "Karthik Kappaganthu",
+    "Yiming Yang",
+    "Shyam Upadhyay",
+    "Manaal Faruqui",
+    " Mausam"
+   ],
+   "2023"
+  ],
+  "2506.22716": [
+   "BEST-Route: Adaptive LLM Routing with Test-Time Optimal Compute",
+   [
+    "Dujian Ding",
+    "Ankur Mallick",
+    "Shaokun Zhang",
+    "Chi Wang",
+    "Daniel Madrigal",
+    "Mirian Del Carmen Hipolito Garcia",
+    "Menglin Xia",
+    "Laks V. S. Lakshmanan",
+    "Qingyun Wu",
+    "Victor R\u00fchle"
+   ],
+   "2025"
+  ],
+  "2404.14618": [
+   "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+   [
+    "Dujian Ding",
+    "Ankur Mallick",
+    "Chi Wang",
+    "Robert Sim",
+    "Subhabrata Mukherjee",
+    "Victor Ruhle",
+    "Laks V. S. Lakshmanan",
+    "Ahmed Hassan Awadallah"
+   ],
+   "2024"
+  ],
+  "2505.24863": [
+   "AlphaOne: Reasoning Models Thinking Slow and Fast at Test Time",
+   [
+    "Junyu Zhang",
+    "Runpei Dong",
+    "Han Wang",
+    "Xuying Ning",
+    "Haoran Geng",
+    "Peihao Li",
+    "Xialin He",
+    "Yutong Bai",
+    "Jitendra Malik",
+    "Saurabh Gupta",
+    "Huan Zhang"
+   ],
+   "2025"
+  ],
+  "2501.19393": [
+   "s1: Simple test-time scaling",
+   [
+    "Niklas Muennighoff",
+    "Zitong Yang",
+    "Weijia Shi",
+    "Xiang Lisa Li",
+    "Li Fei-Fei",
+    "Hannaneh Hajishirzi",
+    "Luke Zettlemoyer",
+    "Percy Liang",
+    "Emmanuel Cand\u00e8s",
+    "Tatsunori Hashimoto"
+   ],
+   "2025"
+  ],
+  "2406.18665": [
+   "RouteLLM: Learning to Route LLMs with Preference Data",
+   [
+    "Isaac Ong",
+    "Amjad Almahairi",
+    "Vincent Wu",
+    "Wei-Lin Chiang",
+    "Tianhao Wu",
+    "Joseph E. Gonzalez",
+    "M Waleed Kadous",
+    "Ion Stoica"
+   ],
+   "2024"
+  ],
+  "2507.04023": [
+   "Do LLMs Overthink Basic Math Reasoning? Benchmarking the Accuracy-Efficiency Tradeoff in Language Models",
+   [
+    "Gaurav Srivastava",
+    "Aafiya Hussain",
+    "Sriram Srinivasan",
+    "Xuan Wang"
+   ],
+   "2025"
+  ],
+  "2510.07880": [
+   "Do LLMs Really Need 10+ Thoughts for \"Find the Time 1000 Days Later\"? Towards Structural Understanding of LLM Overthinking",
+   [
+    "Xinliang Frederick Zhang",
+    "Anhad Mohananey",
+    "Alexandra Chronopoulou",
+    "Pinelopi Papalampidi",
+    "Somit Gupta",
+    "Tsendsuren Munkhdalai",
+    "Lu Wang",
+    "Shyam Upadhyay"
+   ],
+   "2025"
+  ],
+  "2511.03808": [
+   "Optimizing Reasoning Efficiency through Prompt Difficulty Prediction",
+   [
+    "Bo Zhao",
+    "Berkcan Kapusuzoglu",
+    "Kartik Balasubramaniam",
+    "Sambit Sahu",
+    "Supriyo Chakraborty",
+    "Genta Indra Winata"
+   ],
+   "2025"
+  ],
+  "2510.01234": [
+   "LLMRank: Understanding LLM Strengths for Model Routing",
+   [
+    "Shubham Agrawal",
+    "Prasang Gupta"
+   ],
+   "2025"
+  ],
+  "2509.14899": [
+   "CARGO: A Framework for Confidence-Aware Routing of Large Language Models",
+   [
+    "Amine Barrak",
+    "Yosr Fourati",
+    "Michael Olchawa",
+    "Emna Ksontini",
+    "Khalil Zoghlami"
+   ],
+   "2025"
+  ],
+  "2604.10739": [
+   "When More Thinking Hurts: Overthinking in LLM Test-Time Compute Scaling",
+   [
+    "Shu Zhou",
+    "Rui Ling",
+    "Junan Chen",
+    "Xin Wang",
+    "Tao Fan",
+    "Hao Wang"
+   ],
+   "2026"
+  ],
+  "2605.18859": [
+   "TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing",
+   [
+    "Pei Yang",
+    "Wanyi Chen",
+    "Tongyun Yang",
+    "Pengbin Feng",
+    "Jiarong Xing",
+    "Wentao Guo",
+    "Yuhang Yao",
+    "Yuhang Han",
+    "Hanchen Li",
+    "Xu Wang",
+    "Yuan Gao",
+    "Zeyu Wang",
+    "Jie Xiao",
+    "Anjie Yang",
+    "Liang Tian",
+    "Lynn Ai",
+    "Eric Yang",
+    "Tianyu Shi"
+   ],
+   "2026"
+  ],
+  "2601.07206": [
+   "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+   [
+    "Hao Li",
+    "Yiqun Zhang",
+    "Zhaoyan Guo",
+    "Chenxu Wang",
+    "Shengji Tang",
+    "Qiaosheng Zhang",
+    "Yang Chen",
+    "Biqing Qi",
+    "Peng Ye",
+    "Lei Bai",
+    "Zhen Wang",
+    "Shuyue Hu"
+   ],
+   "2026"
+  ],
+  "2508.16636": [
+   "Cognitive Decision Routing in Large Language Models: When to Think Fast, When to Think Slow",
+   [
+    "Y. Du",
+    "C. Guo",
+    "W. Wang",
+    "G. Tang"
+   ],
+   "2025"
+  ],
+  "2510.19208": [
+   "DiSRouter: Distributed Self-Routing for LLM Selections",
+   [
+    "Hang Zheng",
+    "Hongshen Xu",
+    "Yongkai Lin",
+    "Shuai Fan",
+    "Lu Chen",
+    "Kai Yu"
+   ],
+   "2025"
+  ],
+  "2601.02695": [
+   "EvoRoute: Experience-Driven Self-Routing LLM Agent Systems",
+   [
+    "Guibin Zhang",
+    "Haiyang Yu",
+    "Kaiming Yang",
+    "Bingli Wu",
+    "Fei Huang",
+    "Yongbin Li",
+    "Shuicheng Yan"
+   ],
+   "2026"
+  ],
+  "2603.04445": [
+   "Dynamic Model Routing and Cascading for Efficient LLM Inference: A Survey",
+   [
+    "Yasmin Moslem",
+    "John D. Kelleher"
+   ],
+   "2026"
+  ]
+ }
+}

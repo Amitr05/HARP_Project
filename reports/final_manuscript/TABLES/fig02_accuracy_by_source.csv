@@ -1,0 +1,25 @@
+system,source,n,accuracy,ci_lo,ci_hi
+System-1 (R1),banking77,19,0.8421,0.6842,1.0
+System-1 (R1),boolq,25,0.52,0.32,0.72
+System-1 (R1),clinc150,12,0.4167,0.1667,0.6667
+System-1 (R1),gsm8k,36,0.4167,0.25,0.5833
+System-1 (R1),snli,41,0.4634,0.3171,0.6098
+System-1 (R1),sst2,32,0.6875,0.5312,0.8438
+System-1 (R1),strategyqa,38,0.5,0.3421,0.6579
+System-1 (R1),triviaqa,40,0.025,0.0,0.075
+System-2 (R0),banking77,19,0.6316,0.4211,0.8421
+System-2 (R0),boolq,25,1.0,1.0,1.0
+System-2 (R0),clinc150,12,1.0,1.0,1.0
+System-2 (R0),gsm8k,36,0.7778,0.6389,0.9167
+System-2 (R0),snli,41,0.878,0.7805,0.9756
+System-2 (R0),sst2,32,0.8125,0.6875,0.9375
+System-2 (R0),strategyqa,38,0.8158,0.6842,0.9211
+System-2 (R0),triviaqa,40,0.875,0.775,0.975
+HARP (H3d),banking77,19,0.8947,0.7368,1.0
+HARP (H3d),boolq,25,1.0,1.0,1.0
+HARP (H3d),clinc150,12,0.9167,0.75,1.0
+HARP (H3d),gsm8k,36,0.7778,0.6389,0.9167
+HARP (H3d),snli,41,0.8293,0.7073,0.9268
+HARP (H3d),sst2,32,0.8125,0.6875,0.9375
+HARP (H3d),strategyqa,38,0.8158,0.6842,0.9211
+HARP (H3d),triviaqa,40,0.875,0.775,0.975

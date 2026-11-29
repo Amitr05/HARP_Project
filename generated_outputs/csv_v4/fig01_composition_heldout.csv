@@ -1,0 +1,9 @@
+family,source,items
+intent,banking77,19
+intent,clinc150,12
+sentiment,sst2,32
+nli,snli,41
+multihop,boolq,25
+multihop,strategyqa,38
+factoid,triviaqa,40
+math,gsm8k,36

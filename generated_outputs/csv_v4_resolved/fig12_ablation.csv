@@ -1,0 +1,7 @@
+variant,routed_accuracy,s2_share,feasibility_violations
+"Full HARP (conf + difficulty + admissibility, per-family)",0.8519,0.8848,0 (typed gate active)
+Without difficulty gate,0.8477,0.8807,0 (typed gate active)
+Global threshold instead of per-family (R5),0.8601,0.93,0.129 (no contract check)
+Legacy HARP rule (fixed d and conf thresholds),0.8395,0.8066,0 (typed gate active)
+Without confidence gate (difficulty only + admissibility),0.4897,0.1934,0 (typed gate active)
+Without admissibility gate (label-only accuracy unchanged),0.8519,0.8848,0.077 (56 rows)

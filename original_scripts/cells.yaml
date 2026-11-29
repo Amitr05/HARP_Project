@@ -1,0 +1,52 @@
+# S1S2-Bench v0.1 — cell grid specification
+# Target: 12-16 cells x ~200 items => 2,400-3,200 evaluation rows (items shared across contracts).
+# The 24-item built-in sample covers every family/axis combination for pipeline validation;
+# public datasets below replace the sample for the real run.
+
+axes:
+  contract: [label_only, label_rationale, free_form]   # paired-contract trick
+  hops: [1, 2, 3, 4]
+  ambiguity: [low, high]
+  knowledge: [given, external]
+
+families:
+  intent:
+    substrate: CLINC150 (150 intents + OOS), Banking77
+    label_space: 8-16 way + OOS
+    coverage_required: true
+    target_items: 200
+    licence: CC-BY-4.0 (CLINC150), CC-BY-SA-4.0 (Banking77)
+  sentiment:
+    substrate: custom + SST-style
+    label_space: [positive, negative, mixed]
+    target_items: 150
+  nli:
+    substrate: SNLI / MNLI subset
+    label_space: [entailment, neutral, contradiction]
+    target_items: 200
+    licence: CC-BY-SA-4.0 (SNLI)
+  factoid:
+    substrate: 4-way MCQ renderings of Natural Questions / TriviaQA
+    label_space: [A, B, C, D]
+    target_items: 200
+  multihop:
+    substrate: StrategyQA (yes/no), HotpotQA (MCQ + free-form twin)
+    label_space: [yes, no] / [A, B, C, D]
+    target_items: 250          # the hard-but-typed cells carry the paper
+  math:
+    substrate: GSM8K (MCQ render + free-response twin)
+    label_space: [A, B, C, D] + free-form
+    target_items: 250          # elicitation axis, analysed separately from contract
+
+oracle:
+  repeats: 3-5
+  tie_break: cheaper mechanism
+
+scoring:
+  choice/nullable: exact match + macro-F1
+  free_text: token-F1 (+ EM reported)
+  label_rationale: decision-part exact match (rationale judged separately)
+  score: 1 - |pred - gold|
+
+retry_policy:                       # the tax under study
+  on_inadmissible_route: reject, force S2 retry, charge router for retry cost+latency

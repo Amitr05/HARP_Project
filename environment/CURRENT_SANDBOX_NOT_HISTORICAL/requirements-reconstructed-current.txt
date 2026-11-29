@@ -1,0 +1,15 @@
+# RECONSTRUCTED / CURRENT ENVIRONMENT. NOT THE HISTORICAL EXPERIMENTAL ENVIRONMENT.
+# The original `pip freeze` was never recovered (original_paper_artifacts/RECOVERY_REPORT.md, section 0).
+# Every pin below appears in a project file (requirements.txt). "Installed" = version measured in the
+# audit sandbox (Python 3.13.18) during the discrepancy-resolution pass. Nothing here shows which versions
+# produced the original experiments. See ENVIRONMENT_PROVENANCE.md.
+# Python: 3.13.18 (measured). requirements.txt says "Tested with Python 3.13 on Linux" (declared).
+numpy==2.3.5             # declared; installed 2.3.5; used by s1s2bench scripts
+scikit-learn==1.6.1      # declared; installed 1.6.1; used by s1_v3.py and baselines
+scipy==1.17.1            # declared; installed 1.17.1; used by dev_sentiment_paired_check.py
+matplotlib==3.11.2       # declared; installed 3.11.2; used by analysis_v4.py and real_figures.py
+pandas==2.2.3            # declared; installed 2.2.3; not imported by any scanned .py file
+python-docx==1.1.2       # declared; installed 1.1.2; used by paper/build_docx.py
+pillow==13.0.0           # declared; installed 13.0.0; used by paper/build_pdf.py
+reportlab==5.1.0         # declared; NOT installed at first check; installed for the PDF rebuild in this pass
+pypdf==6.21.4            # declared; NOT installed at first check; installed for PDF text checks in this pass

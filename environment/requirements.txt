@@ -1,0 +1,11 @@
+# Tested with Python 3.13 on Linux. All packages are free and open source. No API key is needed for the v3 pipeline.
+numpy==2.3.5
+scikit-learn==1.6.1
+scipy==1.17.1
+matplotlib==3.11.2
+python-docx==1.1.2
+pandas==2.2.3
+# Added in audit v5 (PDF rendering and verification scripts); versions as installed and tested
+reportlab==5.1.0
+pypdf==6.21.4
+pillow==13.0.0

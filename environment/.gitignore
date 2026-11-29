@@ -1,0 +1,10 @@
+# Secrets: never commit (API keys live here)
+.env
+config_keys.txt
+**/.env
+**/config_keys.txt
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/

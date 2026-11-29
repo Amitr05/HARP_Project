@@ -1,0 +1,30 @@
+{
+ "rows": 729,
+ "s2_cost_per_call_est": 2.2616883116883117e-05,
+ "policies": {
+  "R0 always-S2": {
+   "violation_rate": 0.0,
+   "violations": 0,
+   "s1_routes": 0,
+   "retry_tax_per_1k_est": 0.0
+  },
+  "R1 always-S1": {
+   "violation_rate": 0.6666666666666666,
+   "violations": 486,
+   "s1_routes": 729,
+   "retry_tax_per_1k_est": 0.015077922077922079
+  },
+  "R5 confidence-only (fixed 0.65)": {
+   "violation_rate": 0.1289437585733882,
+   "violations": 94,
+   "s1_routes": 141,
+   "retry_tax_per_1k_est": 0.0029163059163059162
+  },
+  "HARP": {
+   "violation_rate": 0.0,
+   "violations": 0,
+   "s1_routes": 196,
+   "retry_tax_per_1k_est": 0.0
+  }
+ }
+}

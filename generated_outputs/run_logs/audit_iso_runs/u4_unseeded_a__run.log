@@ -1,0 +1,7 @@
+intent SVC-tfidf-C1-bal {'accuracy': 0.912, 'macro_f1': 0.7794, 'n': 1705}
+sentiment NB-count {'accuracy': 0.6637, 'macro_f1': 0.6586, 'n': 336}
+nli LR-tfidf-C3-bal {'accuracy': 0.4753, 'macro_f1': 0.4746, 'n': 587}
+multihop LR-tfidf-C3-bal {'accuracy': 0.5615, 'macro_f1': 0.5614, 'n': 187}
+factoid LR-tfidf-C30 {'accuracy': 0.0563, 'macro_f1': 0.0579, 'n': 160}
+math LR-tfidf-C3 {'accuracy': 0.3542, 'macro_f1': 0.3562, 'n': 144}
+EXIT 0

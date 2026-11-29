@@ -1,0 +1,10 @@
+category,count
+wrong System-1 answers (all items),133
+wrong System-2 answers (all items),38
+System-2 HTTP 503 failures,12
+HARP full: missed escalations,5
+HARP full: unnecessary escalations,87
+HARP full: S2 wrong on routed-S2 items,31
+"feasibility violations, no admissibility gate (rows)",56
+out-of-domain errors,
+hybrid seam errors,
