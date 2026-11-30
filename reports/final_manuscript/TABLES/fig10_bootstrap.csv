@@ -1,7 +1,7 @@
 quantity,policy,estimate,ci_lo,ci_hi
-bootstrap accuracy,always-S2,0.8436,0.7942,0.8889
-bootstrap accuracy,HARP full (H3d),0.8519,0.8066,0.893
+bootstrap accuracy,always-S2,0.8436,0.7984,0.8889
+bootstrap accuracy,HARP full (H3d),0.8519,0.8066,0.8971
 bootstrap accuracy,R5 global,0.8601,0.8148,0.9012
 paired difference (points),HARP full (H3d) - always-S2,0.82,-2.06,3.7
 paired difference (points),H3 - always-S2,0.41,-2.47,3.29
-paired difference (points),R5 - always-S2,1.65,0.0,3.7
+paired difference (points),R5 - always-S2,1.65,-0.41,3.7

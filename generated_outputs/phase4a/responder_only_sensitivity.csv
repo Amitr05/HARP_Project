@@ -1,0 +1,8 @@
+short,policy,n_all,correct_all,acc_all,cost_per_1k_usd_5dp,n_responding,correct_responding,acc_responding,s1_routes_responding,delta_vs_r0_responding_pp,boot_5k_ci_lo_pp,boot_5k_ci_hi_pp,mcnemar_b_w_responding,net_vs_r0_responding,mcnemar_p_responding,wins_on_503_outages
+R0,R0 always-S2,243,205,0.8436,0.02150,231,205,0.8874,0,+0.00,+0.00,+0.00,0/0,+0,1.0000,0
+R1,R1 always-S1,243,110,0.4527,0.00000,231,104,0.4502,231,-43.72,-51.52,-35.50,18/119,-101,0.0000,6
+H1,H1 legacy HARP (d<=0.45 & conf>=0.65),243,204,0.8395,0.01745,231,200,0.8658,43,-2.16,-5.63,+0.87,5/10,-5,0.3018,4
+R5,R5 global conf threshold (nested),243,209,0.8601,0.01932,231,206,0.8918,14,+0.43,-0.87,+2.16,2/1,+1,1.0000,3
+H3,H3 HARP-v3 per-family conf (nested),243,206,0.8477,0.01800,231,203,0.8788,26,-0.87,-3.46,+1.73,4/6,-2,0.7539,3
+H3d,H3d HARP-v3 + difficulty gate (nested),243,207,0.8519,0.01805,231,204,0.8831,25,-0.43,-3.03,+2.16,4/5,-1,1.0000,3
+ORC,ORC oracle (not a policy),243,229,0.9424,0.01138,231,223,0.9654,104,+7.79,+4.33,+11.26,18/0,+18,0.0000,6

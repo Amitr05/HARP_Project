@@ -6,6 +6,7 @@ Layout follows the Springer Nature SN Computer Science example supplied by the u
   - sans-serif bold headings, serif body text, "Fig. n" / "Table n" captions
   - tables with horizontal rules only; numbered references "1." with hanging indent
 Citations {@key} are numbered in order of first appearance, shown as [n]."""
+import argparse
 import os
 import re
 import sys
@@ -13,7 +14,7 @@ import sys
 from docx import Document
 from docx.enum.section import WD_SECTION
 from docx.enum.table import WD_TABLE_ALIGNMENT
-from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING, WD_TAB_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
@@ -23,15 +24,48 @@ from refs import REFS  # noqa: E402
 from refs_springer import SPRINGER  # noqa: E402  (editorial v7: Springer numbered style)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, "paper_src.md")
-OUT_DOCX = os.path.join(HERE, "S1S2_routing_paper.docx")
-OUT_BIB = os.path.join(HERE, "references.bib")
+REVIEW_DIR = os.path.join(os.path.dirname(HERE), "review_candidate")
+DEFAULT_SRC = os.path.join(HERE, "paper_src.md")
+DEFAULT_OUT_DOCX = os.path.join(REVIEW_DIR, "S1S2_routing_paper_review.docx")
+DEFAULT_OUT_BIB = os.path.join(REVIEW_DIR, "references.bib")
+
+_parser = argparse.ArgumentParser(description="Build HARP Springer-style DOCX review manuscript.")
+_parser.add_argument("--src", default=DEFAULT_SRC, help="Path to source markdown file.")
+_parser.add_argument("--out-docx", default=DEFAULT_OUT_DOCX, help="Output DOCX file path.")
+_parser.add_argument("--out-bib", default=DEFAULT_OUT_BIB, help="Output BibTeX file path.")
+_args, _ = _parser.parse_known_args()
+SRC = os.path.abspath(_args.src)
+OUT_DOCX = os.path.abspath(_args.out_docx)
+OUT_BIB = os.path.abspath(_args.out_bib)
 
 SERIF = "Times New Roman"
 SANS = "Arial"  # stand-in for the Myriad Pro used by the example
-TEXT_W = 8.27 - 0.75 * 2          # usable width, inches
+TEXT_W = 8.27 - 0.75 * 2          # usable width, inches (6.77 in)
 COL_GAP = 0.3
-COL_W = (TEXT_W - COL_GAP) / 2     # one column
+COL_W = (TEXT_W - COL_GAP) / 2     # one column (3.235 in)
+FULL_FIG_W = 6.30                  # full two-column span width inside TEXT_W (6.77 in)
+SINGLE_FIG_W = COL_W - 0.1         # single-column figure width (3.135 in)
+
+# Per-figure width & column-span table (keyed by paper_src.md relative asset path).
+# Only single-panel Fig. 2 stays at single-column width cleanly; Fig. 1 and dense/multi-panel Figs. 3-9 span full page width.
+FIGURE_LAYOUT = {
+    "figures/fig01_harp_flow.png": {"width_in": FULL_FIG_W, "full_width": True},
+    "figures/v3_fig_reliability.png": {"width_in": SINGLE_FIG_W, "full_width": False},
+    "figures/v3_fig_frontier.png": {"width_in": FULL_FIG_W, "full_width": True},
+    "figures/v3_fig_per_family.png": {"width_in": FULL_FIG_W, "full_width": True},
+    "figures/v4/fig02_accuracy_by_source.png": {"width_in": FULL_FIG_W, "full_width": True},
+    "figures/v4/fig03_cost_accuracy_pareto.png": {"width_in": FULL_FIG_W, "full_width": True},
+    "figures/v4_resolved/fig10_bootstrap_uncertainty.png": {"width_in": FULL_FIG_W, "full_width": True},
+    "figures/v4/fig11_failure_analysis.png": {"width_in": FULL_FIG_W, "full_width": True},
+    "figures/v4/fig12_ablation.png": {"width_in": FULL_FIG_W, "full_width": True},
+    # Phase 4A revised figure assets (Figs. 1, 3, 4, 6, 7, 9)
+    "figures_phase4a/fig01_phase4a.png": {"width_in": FULL_FIG_W, "full_width": True},
+    "figures_phase4a/fig03_phase4a.png": {"width_in": FULL_FIG_W, "full_width": True},
+    "figures_phase4a/fig04_phase4a.png": {"width_in": FULL_FIG_W, "full_width": True},
+    "figures_phase4a/fig06_phase4a.png": {"width_in": FULL_FIG_W, "full_width": True},
+    "figures_phase4a/fig07_phase4a.png": {"width_in": FULL_FIG_W, "full_width": True},
+    "figures_phase4a/fig09_phase4a.png": {"width_in": FULL_FIG_W, "full_width": True},
+}
 
 raw = open(SRC, encoding="utf-8").read()
 body, _, _ = raw.partition("\n## References")
@@ -334,11 +368,12 @@ r.font.name, r.font.size, r.bold = SANS, Pt(10.5), True
 in_abstract = False
 i = 0
 two_col_started = False
+current_cols = 1
 
 
 def start_two_columns():
     """Affiliation block at the foot of the first page, then a continuous two-column section."""
-    global two_col_started
+    global two_col_started, current_cols
     if two_col_started:
         return
     two_col_started = True
@@ -351,7 +386,20 @@ def start_two_columns():
         add_inline(p, a, size=7.5)
     new = doc.add_section(WD_SECTION.CONTINUOUS)
     set_cols(new, 2, COL_GAP)
+    current_cols = 2
     state["no_indent"] = True
+
+
+def ensure_col_mode(n_cols: int):
+    """Switch continuously between 1-column (full-width figures) and 2-column body text."""
+    global current_cols
+    if not two_col_started:
+        start_two_columns()
+    if current_cols == n_cols:
+        return
+    new = doc.add_section(WD_SECTION.CONTINUOUS)
+    set_cols(new, n_cols, COL_GAP if n_cols == 2 else 0.0)
+    current_cols = n_cols
 
 
 while i < len(lines):
@@ -397,8 +445,7 @@ while i < len(lines):
     in_abstract = False
 
     if s.startswith("## "):
-        if not two_col_started:
-            start_two_columns()
+        ensure_col_mode(2)
         h = doc.add_heading(level=1)
         add_inline(h, s[3:], font=SANS)
         state["no_indent"] = True
@@ -406,8 +453,7 @@ while i < len(lines):
         continue
 
     if s.startswith("### "):
-        if not two_col_started:
-            start_two_columns()
+        ensure_col_mode(2)
         h = doc.add_heading(level=2)
         add_inline(h, s[4:], font=SANS)
         state["no_indent"] = True
@@ -423,24 +469,45 @@ while i < len(lines):
         alt, path = m.group(1), m.group(2)
         fig_no = globals().get("fig_no", 0) + 1
         globals()["fig_no"] = fig_no
+        cfg = FIGURE_LAYOUT[path]
+        ensure_col_mode(1 if cfg["full_width"] else 2)
+        img_path = os.path.join(HERE, path)
+        from PIL import Image as _PILImage
+        with _PILImage.open(img_path) as _im:
+            w_px, h_px = _im.size
+            dpi_x = float((_im.info.get("dpi") or (300.0, 300.0))[0] or 300.0)
+        nat_w_in = w_px / dpi_x
+        target_w_in = min(cfg["width_in"], nat_w_in)
+        target_h_in = target_w_in * (h_px / w_px)
         p = doc.add_paragraph()
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p.paragraph_format.line_spacing = 1.0
+        p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
         p.paragraph_format.space_before = Pt(6)
         p.paragraph_format.keep_with_next = True
-        p.add_run().add_picture(os.path.join(HERE, path), width=Inches(COL_W - 0.1))
+        p.paragraph_format.keep_together = True
+        p.add_run().add_picture(img_path, width=Inches(target_w_in), height=Inches(target_h_in))
         cap = doc.add_paragraph()
         cap.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
         cap.paragraph_format.space_after = Pt(6)
         cap.paragraph_format.line_spacing = Pt(10)
+        cap.paragraph_format.keep_together = True
+        if cfg["full_width"]:
+            side_pad = max(0.0, (TEXT_W - target_w_in) / 2.0)
+            cap.paragraph_format.left_indent = Inches(side_pad)
+            cap.paragraph_format.right_indent = Inches(side_pad)
         bid = bm_start(cap, f"fig{fig_no}")
         lab = cap.add_run(f"Fig. {fig_no} ")
         lab.bold = True
         lab.font.size = Pt(8)
         add_inline(cap, alt.rstrip("."), size=8)   # SN CS: no punctuation at the end of a caption
         bm_end(cap, bid)
+        print(f"DOCX Fig. {fig_no}: {path} width={target_w_in:.3f}in height={target_h_in:.3f}in (nat={nat_w_in:.3f}in, scale={target_w_in/nat_w_in:.3f}x, full_width={cfg['full_width']})")
         state["no_indent"] = True
         i += 1
         continue
+
+    ensure_col_mode(2)
 
     # Table: caption above, ruled table below
     if s.startswith("|"):
@@ -490,18 +557,55 @@ while i < len(lines):
         state["no_indent"] = True
         continue
 
-    # Equations: centred, numbered
+    # Equations: numbered cleanly; multi-branch piecewise definitions use aligned readable lines
     if s.startswith("> "):
         eq_no = globals().get("eq_no", 0) + 1
         globals()["eq_no"] = eq_no
         text = s[2:].replace("{eq}", "").strip()
-        p = doc.add_paragraph()
-        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        p.paragraph_format.space_before = Pt(4)
-        p.paragraph_format.space_after = Pt(4)
-        add_inline(p, text, size=9.5)
-        r = p.add_run(f"\t({eq_no})")
-        r.font.size = Pt(9.5)
+        if "; " in text and "route(z, κ) =" in text:
+            lhs, _, rhs = text.partition("=")
+            branches = [b.strip() for b in rhs.strip().split("; ")]
+            eq_tbl = doc.add_table(rows=1, cols=2)
+            eq_tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
+            c_expr, c_num = eq_tbl.cell(0, 0), eq_tbl.cell(0, 1)
+            c_expr.width, c_num.width = Inches(COL_W - 0.36), Inches(0.36)
+            p0 = c_expr.paragraphs[0]
+            p0.alignment = WD_ALIGN_PARAGRAPH.LEFT
+            p0.paragraph_format.space_before = Pt(4)
+            p0.paragraph_format.space_after = Pt(1)
+            p0.paragraph_format.line_spacing = Pt(10.5)
+            p0.paragraph_format.keep_with_next = True
+            add_inline(p0, f"{lhs.strip()} =", size=8.5)
+            for b_idx, branch_txt in enumerate(branches):
+                suffix = ";" if b_idx < len(branches) - 1 else ""
+                bp = c_expr.add_paragraph()
+                bp.alignment = WD_ALIGN_PARAGRAPH.LEFT
+                bp.paragraph_format.left_indent = Inches(0.16)
+                bp.paragraph_format.first_line_indent = Inches(-0.08)
+                bp.paragraph_format.line_spacing = Pt(10.5)
+                bp.paragraph_format.space_after = Pt(4 if b_idx == len(branches) - 1 else 1)
+                bp.paragraph_format.keep_together = True
+                if b_idx < len(branches) - 1:
+                    bp.paragraph_format.keep_with_next = True
+                add_inline(bp, f"{branch_txt}{suffix}", size=8.5)
+            np_par = c_num.paragraphs[0]
+            np_par.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+            np_par.paragraph_format.space_before = Pt(4)
+            r_num = np_par.add_run(f"({eq_no})")
+            r_num.font.size = Pt(9.0)
+            from docx.enum.table import WD_ALIGN_VERTICAL
+            c_num.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
+        else:
+            p = doc.add_paragraph()
+            p.alignment = WD_ALIGN_PARAGRAPH.LEFT
+            p.paragraph_format.tab_stops.add_tab_stop(Inches(COL_W / 2.0), WD_TAB_ALIGNMENT.CENTER)
+            p.paragraph_format.tab_stops.add_tab_stop(Inches(COL_W), WD_TAB_ALIGNMENT.RIGHT)
+            p.paragraph_format.space_before = Pt(4)
+            p.paragraph_format.space_after = Pt(4)
+            p.add_run("\t")
+            add_inline(p, text, size=9.5)
+            r = p.add_run(f"\t({eq_no})")
+            r.font.size = Pt(9.5)
         i += 1
         state["no_indent"] = True
         continue
@@ -522,6 +626,7 @@ while i < len(lines):
     i += 1
 
 # ---------- references ----------
+ensure_col_mode(2)
 h = doc.add_heading(level=1)
 h.add_run("References")
 for n, key in enumerate(order, start=1):
@@ -539,6 +644,8 @@ for n, key in enumerate(order, start=1):
     r2.font.size = Pt(8.5)
     bm_end(p, bid)
 
+os.makedirs(os.path.dirname(OUT_DOCX), exist_ok=True)
+os.makedirs(os.path.dirname(OUT_BIB), exist_ok=True)
 doc.save(OUT_DOCX)
 
 # ---------- corrected bibliography ----------
